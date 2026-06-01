@@ -1,0 +1,15 @@
+IMPORTANTE:
+Se rehízo el archivo assets/css/estilos.css usando las clases reales del proyecto:
+- contenedor-login
+- formulario
+- dashboard
+- menu
+- tablas
+- formularios internos
+
+También se copió el logo en:
+assets/img/logo.png
+
+Si no ves cambios en el navegador, presiona:
+CTRL + F5
+o limpia la caché del navegador.
